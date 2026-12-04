@@ -1,0 +1,11 @@
+[project]
+name = "dimuon"
+version = "1.0.0"
+description = "Dimuon invariant-mass spectrum analysis of CMS Open Data (2012, 8 TeV)"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Gökhan Karahanoğulları" }]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]

@@ -1,0 +1,13 @@
+# data (2.1 GB, downloaded by scripts/download_data.sh)
+data/
+*.part
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# local helper files (not part of the project)
+publish.sh
+ANLATIM.md
